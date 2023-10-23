@@ -1,4 +1,6 @@
 ## Diagrams
+All the images in from sections other than this one are part of the .zip files below
+
 | Plurish Version | File | Description | Date |
 | --------------- | ---- | ----------- | ---- |
 | 0.1 | [plurish-v0_1-architecture.zip](https://github.com/plurish/.github/files/13065513/plurish-v0_1-architecture.zip) |  | 22/10/2023 |
