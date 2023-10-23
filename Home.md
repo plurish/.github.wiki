@@ -1,4 +1,4 @@
-## Welcome to Plurish wiki!
+## Welcome!
 
 🎮 Plurish is a gaming and live streaming service.
 
