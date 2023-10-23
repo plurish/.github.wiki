@@ -4,7 +4,8 @@
 | 0.1 | [plurish-v0_1-architecture.zip](https://github.com/plurish/.github/files/13065513/plurish-v0_1-architecture.zip) |  | 22/10/2023 |
 
 ### v0.1
-![image](https://github.com/plurish/.github/assets/81171856/c77dacd3-7401-4c0b-802f-a68aeb282795)
+#### Solution Architecture
+<img src='https://github.com/plurish/.github/assets/81171856/c77dacd3-7401-4c0b-802f-a68aeb282795' width='900px'>
 
 **Nginx**
 - Reverse proxy: it's the one that will redirect
@@ -49,3 +50,8 @@ admins and streamers
 - Execute much more reads than inserts
 and updates, which is generally more
 perfomant in NoSQL ones
+
+#### Software Architecture
+User DB
+
+<img src='https://github.com/plurish/.github/assets/81171856/46195bcd-8d24-4457-b9b6-4cb3b9b08f0c' width='900px'>
