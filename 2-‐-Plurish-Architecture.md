@@ -1,5 +1,5 @@
 ## Diagrams
-All the images in from sections other than this one are part of the .zip files below
+All images from the sections other than this one are part of the .zip files below
 
 | Plurish Version | File | Description | Date |
 | --------------- | ---- | ----------- | ---- |
