@@ -1,4 +1,4 @@
-## Welcome!
+## Plurish 
 
 🎮 Plurish is a gaming and live streaming service.
 
@@ -11,4 +11,4 @@
 - [Thiago](https://github.com/Ghitado)
 - [Adriano Padovesi](https://github.com/Padovesi)
 - [Gustavo Henrique](https://github.com/gustavenrique)
-- [Gustavo Formagio]()
+- [Gustavo Formagio](https://github.com/fmgustavo)
