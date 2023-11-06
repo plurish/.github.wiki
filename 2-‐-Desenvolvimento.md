@@ -1,0 +1,1 @@
+Nesta seção, o objetivo é documentar a respeito de tópicos relacionados ao processo de desenvolvimento no Plurish, desde stack usada e instruções para uso, até boas práticas seguidas no time e arquitetura técnica das soluções/softwares.
