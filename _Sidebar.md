@@ -1,8 +1,0 @@
-- Regras de Negócio
-- Desenvolvimento
-    - Arquitetura
-    - Stack
-        - Ferramentas e Recomendações
-        - Docker
-        - PHP e Symfony
-        - TS, Vue(tify) Tailwind e SASS
