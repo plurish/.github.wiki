@@ -1,10 +1,9 @@
-### [**Home**](https://github.com/plurish/.github/wiki)
+## [**Home**](https://github.com/plurish/.github/wiki)
 [Plurish](https://github.com/plurish/.github/wiki#plurish)
 
 
 
-### [**1 - Regras de Negócio**](https://github.com/plurish/.github/wiki/%E2%81%9F1-%E2%80%90-Regras-de-Neg%C3%B3cio)
-***
+## [**1 - Regras de Negócio**](https://github.com/plurish/.github/wiki/%E2%81%9F1-%E2%80%90-Regras-de-Neg%C3%B3cio)
 [Diagrams](https://github.com/plurish/.github/wiki/%E2%81%9F1-%E2%80%90-Regras-de-Neg%C3%B3cio#diagrams)
 
 [v0.1](https://github.com/plurish/.github/wiki/%E2%81%9F1-%E2%80%90-Regras-de-Neg%C3%B3cio#v01) 
@@ -15,12 +14,11 @@
 
 
 
-### [**2 - Desenvolvimento**](https://github.com/plurish/.github/wiki/%E2%81%9F2-%E2%80%90-Desenvolvimento)
-***
+## [**2 - Desenvolvimento**](https://github.com/plurish/.github/wiki/%E2%81%9F2-%E2%80%90-Desenvolvimento)
 
 
-### [**2.1 - Arquitetura**](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura)
-***
+
+## [**2.1 - Arquitetura**](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura)
 [Diagramas](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#diagramas)
 
 >[Versão 0.1.0](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#vers%C3%A3o-010)
@@ -39,16 +37,14 @@
 
 
 
-### [**2.2 - Stack**](https://github.com/plurish/.github/wiki/%E3%85%A42.2-%E2%80%90-Stack)
-***
+## [**2.2 - Stack**](https://github.com/plurish/.github/wiki/%E3%85%A42.2-%E2%80%90-Stack)
 [Introdução](https://github.com/plurish/.github/wiki/%E3%85%A42.2-%E2%80%90-Stack#introdu%C3%A7%C3%A3o)
 
 [Para novos devs](https://github.com/plurish/.github/wiki/%E3%85%A42.2-%E2%80%90-Stack#para-novos-devs)
 
 
 
-### [**2.2.1 - Ferramentas & Recomendação**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.1-%E2%80%90-Ferramentas-&-Recomenda%C3%A7%C3%B5es)
-***
+## [**2.2.1 - Ferramentas & Recomendação**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.1-%E2%80%90-Ferramentas-&-Recomenda%C3%A7%C3%B5es)
 [VS Code](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.1-%E2%80%90-Ferramentas-&-Recomenda%C3%A7%C3%B5es#vs-code)
 
 >[Extensões](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.1-%E2%80%90-Ferramentas-&-Recomenda%C3%A7%C3%B5es#extens%C3%B5es)
@@ -73,8 +69,7 @@
 
 
 
-### [**2.2.2 - Docker**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker)
-***
+## [**2.2.2 - Docker**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker)
 [Introdução](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#introdu%C3%A7%C3%A3o)
 
 [Conceitos](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#conceitos)
@@ -103,16 +98,14 @@
 
 
 
-### [**2.2.3 - PHP & Symfony**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony)
-***
+## [**2.2.3 - PHP & Symfony**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony)
 [PHP](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony#php)
 
 [Symfony](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony#symfony)
 
 
 
-### [**2.2.4 -TS, Vue(tify), Tailwind e SASS**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS)
-***
+## [**2.2.4 -TS, Vue(tify), Tailwind e SASS**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS)
 [TypeScript](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS#typescript)
 
 [Vue](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS#vue)
