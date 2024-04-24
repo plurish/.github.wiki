@@ -21,19 +21,19 @@
 ## [**2.1 - Arquitetura**](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura)
 [Diagramas](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#diagramas)
 
-* [Versão 0.1.0](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#vers%C3%A3o-010)
+ [Versão 0.1.0](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#vers%C3%A3o-010)
 
-* >[Nginx](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#nginx)
+* [Nginx](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#nginx)
 
-* >[UI](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#ui)
+* [UI](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#ui)
 
-* >[API Gateway](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#api-gateway)
+* [API Gateway](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#api-gateway)
 
-* >[External Games API](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#external-games-api)
+* [External Games API](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#external-games-api)
 
-* >[User DB](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#user-db)
+* [User DB](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#user-db)
 
-* >[Log DB](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#log-db)
+* [Log DB](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#log-db)
 
 
 
@@ -82,9 +82,9 @@
 
 * [Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#windows)
 
-* >[Docker Engine no WSL 2](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-engine-no-wsl-2)
+ >[Docker Engine no WSL 2](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-engine-no-wsl-2)
 
-* >[Docker Desktop para Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-desktop-para-windows)
+ >[Docker Desktop para Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-desktop-para-windows)
 
  [Exemplos práticos](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#exemplos-pr%C3%A1ticos)
 
