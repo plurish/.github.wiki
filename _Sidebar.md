@@ -82,9 +82,9 @@
 
 * [Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#windows)
 
- >[Docker Engine no WSL 2](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-engine-no-wsl-2)
+* [Docker Engine no WSL 2](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-engine-no-wsl-2)
 
- >[Docker Desktop para Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-desktop-para-windows)
+* [Docker Desktop para Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-desktop-para-windows)
 
  [Exemplos práticos](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#exemplos-pr%C3%A1ticos)
 
