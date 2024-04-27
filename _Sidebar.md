@@ -18,7 +18,7 @@
 
 
 
-  * ## [**Arquitetura**](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura)
+* ## [**Arquitetura**](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura)
 [Diagramas](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#diagramas)
 
   [Versão 0.1.0](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura#vers%C3%A3o-010)
@@ -70,42 +70,42 @@
 
 
   * ## [**Docker**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker)
-*  [Introdução](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#introdu%C3%A7%C3%A3o)
+[Introdução](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#introdu%C3%A7%C3%A3o)
 
-*  [Conceitos](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#conceitos)
+[Conceitos](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#conceitos)
 
-*  [Os porquês do uso de Docker](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#os-porqu%C3%AAs-do-uso-de-docker)
+[Os porquês do uso de Docker](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#os-porqu%C3%AAs-do-uso-de-docker)
 
-*  [Instalação](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#instala%C3%A7%C3%A3o)
+[Instalação](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#instala%C3%A7%C3%A3o)
 
-   * [Linux e MacOS](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#linux-e-macos)
+ [Linux e MacOS](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#linux-e-macos)
 
-   * [Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#windows)
+ [Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#windows)
 
-   * [Docker Engine no WSL 2](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-engine-no-wsl-2)
+ [Docker Engine no WSL 2](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-engine-no-wsl-2)
 
-   * [Docker Desktop para Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-desktop-para-windows)
+ [Docker Desktop para Windows](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-desktop-para-windows)
 
-*  [Exemplos práticos](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#exemplos-pr%C3%A1ticos)
+ [Exemplos práticos](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#exemplos-pr%C3%A1ticos)
 
-   * [Dockerfile](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#dockerfile)
+ [Dockerfile](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#dockerfile)
 
-   * [Docker Compose](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-compose)
+ [Docker Compose](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#docker-compose)
 
-*  [Referências](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#refer%C3%AAncias)
+ [Referências](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#refer%C3%AAncias)
 
-*  [Bônus](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#b%C3%B4nus)
+ [Bônus](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.2-%E2%80%90-Docker#b%C3%B4nus)
 
 
 
    * ## [**PHP & Symfony**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony)
-*  [PHP](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony#php)
+ [PHP](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony#php)
 
-*  [Symfony](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony#symfony)
+ [Symfony](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.3-%E2%80%90-PHP-e-Symfony#symfony)
 
 
 
    * ## [**TS, Vue(tify), Tailwind e SASS**](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS)
-*  [TypeScript](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS#typescript)
+ [TypeScript](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS#typescript)
 
-*  [Vue](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS#vue)
+ [Vue](https://github.com/plurish/.github/wiki/%E3%85%A4%E3%85%A42.2.4-%E2%80%90-TS,-Vue(tify),-Tailwind-e-SASS#vue)
