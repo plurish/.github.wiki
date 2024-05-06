@@ -9,6 +9,5 @@
 - [Monique](https://github.com/MonRaes)
 - [Thayane](https://github.com/Thayane25)
 - [Thiago](https://github.com/Ghitado)
-- [Adriano Padovesi](https://github.com/Padovesi)
 - [Gustavo Henrique](https://github.com/gustavenrique)
 - [Gustavo Formagio](https://github.com/fmgustavo)
