@@ -1,4 +1,4 @@
-# [**Home**](https://github.com/plurish/.github/wiki)
+# [Home](https://github.com/plurish/.github/wiki)
 
 # [**Regras de Negócio**](https://github.com/plurish/.github/wiki/%E2%81%9F1-%E2%80%90-Regras-de-Neg%C3%B3cio)
 
