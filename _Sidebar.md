@@ -4,8 +4,6 @@
 
 # [**Desenvolvimento**](https://github.com/plurish/.github/wiki/%E2%81%9F2-%E2%80%90-Desenvolvimento)
 
-
-
 ## [**Arquitetura**](https://github.com/plurish/.github/wiki/%E3%85%A42.1-%E2%80%90-Arquitetura)
 
 ## [**Stack**](https://github.com/plurish/.github/wiki/%E3%85%A42.2-%E2%80%90-Stack)
